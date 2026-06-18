@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.clasp.json
+node_modules/
+credentials*.json
+token*.json
+*.log
+
